@@ -1,2 +1,25 @@
-# Auto detect text files and perform LF normalization
+# Auto-detect text files and normalize line endings to LF
 * text=auto
+
+# Explicitly declare Python and text files to use LF line endings
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Keep Windows batch/PowerShell scripts with CRLF (if you use them)
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Treat audio, images, and models as binary (prevents file corruption)
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.pkl binary
+*.onnx binary
